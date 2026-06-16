@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAQ TECH | Future Tech Starts Here</title>
+    <meta name="description" content="Gaming, AI, Tech Tutorials, Android Emulation & Digital Innovation.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Orbitron', 'sans-serif'],
+                    },
+                    colors: {
+                        electricBlue: '#007BFF',
+                        neonCyan: '#00F2FF',
+                        darkNavy: '#0a1128',
+                        darkGradient: '#050a14',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background: linear-gradient(135deg, #000000 0%, #050a14 100%); color: white; }
+        .glass-card { background: rgba(10, 17, 40, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(0, 242, 255, 0.2); }
+        .glass-card:hover { border-color: #00F2FF; box-shadow: 0 0 20px rgba(0, 242, 255, 0.2); transform: translateY(-5px); transition: all 0.3s ease; }
+        .text-gradient { background: linear-gradient(to right, #007BFF, #00F2FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .particle-bg { background-image: radial-gradient(circle at 50% 50%, rgba(0, 242, 255, 0.1) 0%, transparent 50%); }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-neonCyan selection:text-black">
+
+    <nav id="navbar" class="fixed w-full z-50 top-0 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#" class="font-heading text-2xl font-bold tracking-wider text-white">ZAQ<span class="text-neonCyan">TECH</span></a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#categories" class="hover:text-neonCyan transition">Categories</a>
+                    <a href="#latest" class="hover:text-neonCyan transition">Videos</a>
+                    <a href="#community" class="hover:text-neonCyan transition">Community</a>
+                    <a href="#subscribe" class="bg-electricBlue hover:bg-neonCyan hover:text-black transition px-6 py-2 rounded-full font-bold shadow-[0_0_15px_rgba(0,123,255,0.5)]">Subscribe</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-20 particle-bg overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80')] opacity-20 bg-cover bg-center mix-blend-overlay"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <span class="text-neonCyan font-heading tracking-[0.2em] uppercase text-sm mb-4 block">Welcome to the Edge of Innovation</span>
+            <h1 class="font-heading text-5xl md:text-7xl font-black mb-6 leading-tight">Future Tech <span class="text-gradient">Starts Here</span></h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto">Gaming, AI, Tech Tutorials, Android Emulation & Digital Innovation.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://youtube.com" target="_blank" class="bg-electricBlue hover:bg-neonCyan hover:text-black transition px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(0,123,255,0.4)]">
+                    <i class="fa-brands fa-youtube text-xl"></i> Subscribe on YouTube
+                </a>
+                <a href="#categories" class="border border-neonCyan text-neonCyan hover:bg-neonCyan hover:text-black transition px-8 py-4 rounded-full font-bold text-center">
+                    Explore Guides
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 border-y border-white/10 bg-darkNavy/50 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <h3 class="font-heading text-4xl text-neonCyan font-bold mb-2 counter" data-target="100">0</h3>
+                <p class="text-gray-400 text-sm uppercase tracking-wider">Tech Guides</p>
+            </div>
+            <div>
+                <h3 class="font-heading text-4xl text-neonCyan font-bold mb-2 counter" data-target="50000">0</h3>
+                <p class="text-gray-400 text-sm uppercase tracking-wider">Subscribers</p>
+            </div>
+            <div>
+                <h3 class="font-heading text-4xl text-neonCyan font-bold mb-2 counter" data-target="250">0</h3>
+                <p class="text-gray-400 text-sm uppercase tracking-wider">Gaming Optimizations</p>
+            </div>
+            <div>
+                <h3 class="font-heading text-4xl text-neonCyan font-bold mb-2 counter" data-target="50">0</h3>
+                <p class="text-gray-400 text-sm uppercase tracking-wider">AI Tutorials</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="py-24 max-w-7xl mx-auto px-4">
+        <h2 class="font-heading text-4xl font-bold text-center mb-16">Explore <span class="text-neonCyan">Topics</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass-card p-8 rounded-2xl text-center cursor-pointer">
+                <i class="fa-solid fa-gamepad text-4xl text-electricBlue mb-4"></i>
+                <h3 class="font-heading text-xl font-bold mb-2">Gaming</h3>
+                <p class="text-gray-400 text-sm">Hardware reviews & performance tweaks.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl text-center cursor-pointer">
+                <i class="fa-solid fa-microchip text-4xl text-neonCyan mb-4"></i>
+                <h3 class="font-heading text-xl font-bold mb-2">AI Tools</h3>
+                <p class="text-gray-400 text-sm">Stay ahead with the latest AI workflows.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl text-center cursor-pointer">
+                <i class="fa-brands fa-android text-4xl text-electricBlue mb-4"></i>
+                <h3 class="font-heading text-xl font-bold mb-2">Android Emulation</h3>
+                <p class="text-gray-400 text-sm">Run mobile apps seamlessly on PC.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="latest" class="py-24 bg-darkNavy/30 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="font-heading text-4xl font-bold text-center mb-16">Latest <span class="text-neonCyan">Uploads</span></h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative group cursor-pointer rounded-2xl overflow-hidden border border-white/10 hover:border-neonCyan transition">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80" alt="Video Thumbnail" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-black/50 flex items-center justify-center">
+                        <div class="w-20 h-20 bg-electricBlue/90 rounded-full flex items-center justify-center backdrop-blur-md group-hover:scale-110 transition">
+                            <i class="fa-solid fa-play text-2xl ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <span class="bg-neonCyan/20 text-neonCyan px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Featured Tutorial</span>
+                    <h3 class="font-heading text-3xl font-bold mt-4 mb-4">Ultimate Windows 11 Optimization Guide for Gaming</h3>
+                    <p class="text-gray-400 mb-6">Boost your FPS and lower latency with these hidden settings. Perfect for low-end and high-end PCs alike.</p>
+                    <div class="flex items-center gap-4 text-sm text-gray-400 mb-8">
+                        <span><i class="fa-solid fa-eye text-neonCyan mr-2"></i> 125K Views</span>
+                        <span><i class="fa-solid fa-clock text-neonCyan mr-2"></i> 2 Days Ago</span>
+                    </div>
+                    <a href="#" class="bg-white/10 hover:bg-white/20 transition px-6 py-3 rounded-lg font-bold border border-white/10">
+                        Watch Now on YouTube <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 max-w-7xl mx-auto px-4">
+        <h2 class="font-heading text-4xl font-bold text-center mb-16">Why <span class="text-neonCyan">ZAQ TECH?</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="flex items-start gap-4 p-6 glass-card rounded-2xl">
+                <div class="bg-electricBlue/20 p-4 rounded-xl text-electricBlue"><i class="fa-solid fa-book-open text-2xl"></i></div>
+                <div>
+                    <h4 class="font-heading text-lg font-bold mb-2">Beginner-Friendly</h4>
+                    <p class="text-gray-400 text-sm">Complex tech concepts broken down into easy, step-by-step instructions.</p>
+                </div>
+            </div>
+            <div class="flex items-start gap-4 p-6 glass-card rounded-2xl">
+                <div class="bg-neonCyan/20 p-4 rounded-xl text-neonCyan"><i class="fa-solid fa-vial text-2xl"></i></div>
+                <div>
+                    <h4 class="font-heading text-lg font-bold mb-2">Real-World Testing</h4>
+                    <p class="text-gray-400 text-sm">Every tutorial and tweak is thoroughly tested on live systems before publishing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-darkNavy/30">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="font-heading text-4xl font-bold text-center mb-16">Community <span class="text-neonCyan">Feedback</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="flex text-neonCyan mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-300 italic mb-6">"The Android emulation guide saved me hours of frustration. Easiest tutorial I've ever followed."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-600 rounded-full flex items-center justify-center font-bold">M</div>
+                        <div><h5 class="font-bold text-sm">Marcus T.</h5><span class="text-xs text-gray-400">Gamer</span></div>
+                    </div>
+                </div>
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="flex text-neonCyan mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-300 italic mb-6">"ZAQ TECH's PC optimization literally doubled my FPS in Cyberpunk. Absolutely insane value."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-600 rounded-full flex items-center justify-center font-bold">S</div>
+                        <div><h5 class="font-bold text-sm">Sarah Jenkins</h5><span class="text-xs text-gray-400">Tech Enthusiast</span></div>
+                    </div>
+                </div>
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="flex text-neonCyan mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-300 italic mb-6">"Straight to the point, no fluff. Best tech channel for keeping up with new AI tools."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-600 rounded-full flex items-center justify-center font-bold">D</div>
+                        <div><h5 class="font-bold text-sm">David R.</h5><span class="text-xs text-gray-400">Developer</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="community" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-electricBlue/10 blur-[100px]"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center glass-card p-12 rounded-3xl border border-neonCyan/30 shadow-[0_0_50px_rgba(0,242,255,0.1)]">
+            <h2 class="font-heading text-4xl md:text-5xl font-bold mb-4">Join the ZAQ TECH <span class="text-neonCyan">Community</span></h2>
+            <p class="text-gray-300 mb-8 text-lg">Get our <strong>Free PC Optimization Guide</strong> and never miss a tutorial. Join our Discord and Newsletter.</p>
+            <form onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="flex flex-col sm:flex-row gap-4 justify-center max-w-2xl mx-auto">
+                <input type="text" placeholder="First Name" required class="bg-black/50 border border-white/20 text-white px-6 py-4 rounded-xl focus:outline-none focus:border-neonCyan w-full">
+                <input type="email" placeholder="Email Address" required class="bg-black/50 border border-white/20 text-white px-6 py-4 rounded-xl focus:outline-none focus:border-neonCyan w-full">
+                <button type="submit" class="bg-electricBlue hover:bg-neonCyan hover:text-black transition px-8 py-4 rounded-xl font-bold whitespace-nowrap shadow-[0_0_15px_rgba(0,123,255,0.5)]">
+                    Get Instant Access
+                </button>
+            </form>
+            <div class="mt-8 flex justify-center gap-6">
+                <a href="#" class="text-gray-400 hover:text-[#5865F2] transition text-3xl"><i class="fa-brands fa-discord"></i></a>
+                <a href="#" class="text-gray-400 hover:text-[#FF0000] transition text-3xl"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="text-gray-400 hover:text-[#1DA1F2] transition text-3xl"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#02050a] border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+            <div class="col-span-1 md:col-span-2">
+                <a href="#" class="font-heading text-2xl font-bold tracking-wider text-white block mb-4">ZAQ<span class="text-neonCyan">TECH</span></a>
+                <p class="text-gray-500 max-w-sm">Empowering users with cutting-edge tech tutorials, optimization guides, and digital innovation strategies.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-white">Quick Links</h4>
+                <ul class="space-y-2 text-gray-500">
+                    <li><a href="#categories" class="hover:text-neonCyan transition">Tutorials</a></li>
+                    <li><a href="#latest" class="hover:text-neonCyan transition">Latest Videos</a></li>
+                    <li><a href="#community" class="hover:text-neonCyan transition">Newsletter</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-white">Legal</h4>
+                <ul class="space-y-2 text-gray-500">
+                    <li><a href="#" class="hover:text-neonCyan transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-neonCyan transition">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-neonCyan transition">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 text-center text-gray-600 text-sm border-t border-white/5 pt-8">
+            &copy; 2026 ZAQ TECH. All rights reserved. "Future Tech Starts Here."
+        </div>
+    </footer>
+
+    <a href="https://youtube.com" target="_blank" class="fixed bottom-6 right-6 bg-[#FF0000] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform z-50 flex items-center justify-center group">
+        <i class="fa-brands fa-youtube text-2xl"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 ease-in-out whitespace-nowrap group-hover:ml-2 font-bold">Subscribe</span>
+    </a>
+
+    <div id="exitPopup" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[100] hidden items-center justify-center px-4">
+        <div class="glass-card p-8 md:p-12 rounded-3xl max-w-lg w-full text-center relative">
+            <button onclick="closePopup()" class="absolute top-4 right-4 text-gray-400 hover:text-white transition"><i class="fa-solid fa-xmark text-2xl"></i></button>
+            <h2 class="font-heading text-3xl font-bold mb-4">Wait! Don't leave empty handed.</h2>
+            <p class="text-gray-300 mb-6">Grab our <strong>Free Tech Optimization Guide</strong> before you go.</p>
+            <input type="email" placeholder="Enter your email" class="w-full bg-black/50 border border-white/20 text-white px-6 py-4 rounded-xl focus:outline-none focus:border-neonCyan mb-4">
+            <button onclick="closePopup()" class="w-full bg-electricBlue hover:bg-neonCyan hover:text-black transition px-8 py-4 rounded-xl font-bold shadow-[0_0_15px_rgba(0,123,255,0.5)]">Send me the Guide</button>
+        </div>
+    </div>
+
+    <script>
+        // Sticky Navbar Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+                nav.classList.replace('bg-black/80', 'bg-black/95');
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.classList.replace('bg-black/95', 'bg-black/80');
+            }
+        });
+
+        // Animated Counters
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200; 
+        
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText.replace(/,/g, '');
+                    const inc = target / speed;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc).toLocaleString();
+                        setTimeout(updateCount, 10);
+                    } else {
+                        counter.innerText = target.toLocaleString() + (target > 1000 ? '+' : '');
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        // Trigger counters when scrolled into view
+        let counterTriggered = false;
+        window.addEventListener('scroll', () => {
+            if(!counterTriggered && window.scrollY > 300) {
+                animateCounters();
+                counterTriggered = true;
+            }
+        });
+
+        // Exit Intent Popup Logic
+        let popupShown = false;
+        document.addEventListener('mouseout', (e) => {
+            if (e.clientY < 50 && !popupShown) {
+                document.getElementById('exitPopup').classList.remove('hidden');
+                document.getElementById('exitPopup').classList.add('flex');
+                popupShown = true;
+            }
+        });
+
+        function closePopup() {
+            document.getElementById('exitPopup').classList.add('hidden');
+            document.getElementById('exitPopup').classList.remove('flex');
+        }
+    </script>
+</body>
+</html>
